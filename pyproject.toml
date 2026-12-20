@@ -7,7 +7,7 @@ name = "nutrition-lesson-generator"
 version = "0.2.0"
 description = "Open-source toolkit for evidence-based nutrition education."
 readme = "README.md"
-license = {text = "Apache-2.0"}
+license = {file = "LICENSE"}
 requires-python = ">=3.11"
 authors = [
     {name = "Wang Runyuan", email = "jykmsg@163.com"}
@@ -17,7 +17,6 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Education",
     "Intended Audience :: Healthcare Industry",
-    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
